@@ -9,7 +9,7 @@
 <body>
 
   <header>
-    <nav>
+    <nav class="navbar">
       <ul>
         <li><a href="index.html">Avaleht</a></li>
         <li><a href="t4pseminfo.html">Toitained</a></li>
@@ -18,20 +18,58 @@
     </nav>
   </header>
 
-  <main>
-    <h1>Kalorikalkulaator</h1>
 
-    <p>tutvustus</p>
+<main>
+  <h1>Kalorikalkulaator</h1>
 
-    <h2>Kalkulaator kasutab andmeteks</h2>
-    <ul>
-      <li>Vanus</li>
-      <li>Kaal</li>
-      <li>Pikkus</li>
-      <li>Sugu</li>
-      <li>Aktiivsustase</li>
-    </ul>
-  </main>
+  <p>Allolev kalkulaator aitab sul välja arvutada ligikaudse päevase energiavajaduse. Tegemist on hinnangulise tulemusega, mis sobib üldiseks orientiiriks. Täpsema nõu saamiseks tasub pöörduda toitumisnõustaja või arsti poole.</p>
+
+  <h2>Sisesta oma andmed</h2>
+  <form id="kalorivorm">
+    <div class="vormi_rida">
+      <label for="vanus">Vanus </label>
+      <input type="number" id="vanus" name="vanus" min="10" max="120" required>
+    </div>
+
+    <div class="vormi_rida">
+      <label for="kaal">Kaal (kg)</label>
+      <input type="number" id="kaal" name="kaal" min="20" max="300" step="0.1" required>
+    </div>
+
+    <div class="vormi_rida">
+      <label for="pikkus">Pikkus (cm)</label>
+      <input type="number" id="pikkus" name="pikkus" min="100" max="230" required>
+    </div>
+
+    <div class="vormi_rida">
+      <span>Sugu</span>
+      <label><input type="radio" name="sugu" value="naine" required> Naine</label>
+      <label><input type="radio" name="sugu" value="mees"> Mees</label>
+    </div>
+
+    <div class="vormi_rida">
+      <label for="aktiivsus">Aktiivsustase</label>
+      <select id="aktiivsus" name="aktiivsus" required>
+        <option value="">Vali...</option>
+        <option value="väike">Vähe aktiivne (istuv töö, vähe liikumist)</option>
+        <option value="mõõdukas">Mõõdukalt aktiivne (liigud iga päev)</option>
+        <option value="kõrge">Väga aktiivne (trenni mitu korda nädalas)</option>
+      </select>
+    </div>
+
+    <button type="submit">Arvuta päevane energiavajadus</button>
+  </form>
+
+  <section id="tulemus">
+    <h2>Tulemus</h2>
+    <p>Siia kuvatakse sinu ligikaudne päevane energiavajadus, kui oled vormi täitnud.</p>
+  </section>
+
+  <section>
+    <h2>Kuidas tulemust tõlgendada?</h2>
+    <p>Kalkulaatori tulemus näitab, kui palju kaloreid võiksid päevas keskmiselt tarbida, et hoida oma praegust kehakaalu. Kui soovid kaalu langetada või tõsta, vajad kas väiksemat või suuremat energiakogust, kuid järske muudatusi ei tasu teha. Oluline on, et kalorid tuleksid mitmekesistest toidukordadest, kus on olemas nii süsivesikud, valgud, rasvad kui ka rohkelt köögivilju.</p>
+  </section>
+</main>
 
   <footer>
     <p>&copy; 2025</p>
