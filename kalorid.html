@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kalorikalkulaator</title>
   <link rel="stylesheet" href="dependencies/style.css">
+  <link rel="stylesheet" href="dependencies/kalorid.css">
 </head>
 <body>
 
@@ -27,7 +28,7 @@
   <h2>Sisesta oma andmed</h2>
   <form id="kalorivorm">
     <div class="vormi_rida">
-      <label for="vanus">Vanus </label>
+      <label for="vanus">Vanus</label>
       <input type="number" id="vanus" name="vanus" min="10" max="120" required>
     </div>
 
@@ -43,8 +44,10 @@
 
     <div class="vormi_rida">
       <span>Sugu</span>
-      <label><input type="radio" name="sugu" value="naine" required> Naine</label>
-      <label><input type="radio" name="sugu" value="mees"> Mees</label>
+      <div>
+        <label><input type="radio" name="sugu" value="naine" required> Naine</label>
+        <label><input type="radio" name="sugu" value="mees"> Mees</label>
+      </div>
     </div>
 
     <div class="vormi_rida">
@@ -75,5 +78,6 @@
     <p>&copy; 2025</p>
   </footer>
 
+  <script src="dependencies/script.js"></script>
 </body>
 </html>
